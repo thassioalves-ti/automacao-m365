@@ -1,0 +1,3 @@
+GivenName;Surname;UserPrincipalName;Department;JobTitle;ManagerUpn;Groups;Licenses
+Ana;Souza;ana.souza@contoso.com.br;Financeiro;Analista Financeira;carlos.lima@contoso.com.br;Financeiro|Todos os Colaboradores;SPB
+Bruno;Alves;bruno.alves@contoso.com.br;Comercial;Vendedor;marina.rocha@contoso.com.br;Comercial|Todos os Colaboradores;O365_BUSINESS_ESSENTIALS
